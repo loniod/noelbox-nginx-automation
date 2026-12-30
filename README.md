@@ -258,7 +258,7 @@ solutions, and lessons learned.
 
 🔗 **LinkedIn Post:**
 
-[Read My NoelBox Deployment Post](PASTE-YOUR-LINKEDIN-POST-URL-HERE)
+[Read My NoelBox Deployment Post]https://lnkd.in/p/e78Yet2w
 
 ---
 
